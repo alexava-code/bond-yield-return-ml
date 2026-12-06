@@ -24,3 +24,14 @@ This summary reconstructs research discussions through January 3, 2026 (assumed 
 
 ## Responsible use
 Only distribute authorized research materials. Dependencies remain provisional.
+
+
+## Runnable starter example
+
+[examples/forecast_metrics.R](examples/forecast_metrics.R) — Forecast evaluation: RMSE, MAE and benchmark-relative out-of-sample R².
+
+```sh
+Rscript examples/forecast_metrics.R
+```
+
+This is newly authored demonstration code, not recovered original coursework, thesis code, or production code. Execution has not yet been independently verified. Requires R; thesis implementation remains R-only.
